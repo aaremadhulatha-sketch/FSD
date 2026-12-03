@@ -1,7 +1,7 @@
 import express from "express";
 import {MongoClient ,ObjectId} from "mongodb";
 
-const MONGO_URL = "mongodb+srv://deepikaarugalla_db_user:CTwGuWP9yQWmDb3p@cluster0.wvbmzxj.mongodb.net"; //connecting to mongodb server
+const MONGO_URL = "mongodb+srv://aaremadhulatha_db_user:OjvZQfZcL5pi2ix8@cluster0.mtbjudf.mongodb.net/"; //connecting to mongodb server
 const dbName = "booksDB";
 
 const client = new MongoClient(MONGO_URL);
